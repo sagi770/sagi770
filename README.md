@@ -19,14 +19,14 @@ Things I built and run myself. "The story" links go to the full write-up on my s
 <td width="50%" valign="top">
 <a href="https://tamlil.x-technologies.co.il"><img src="assets/tamlil.jpg" alt="The Tamlil home page: upload a recording, get a transcript arranged by speaker" width="100%"></a>
 <h3>Tamlil · תמליל</h3>
-<p>Upload a recording and get a transcript arranged by speaker, in Hebrew and English, with a synced player. Behind it is a complete product: sign-up and login by SMS, prepaid points, card payments and automatic invoices.</p>
+<p>Upload a recording and get a transcript arranged by speaker, in Hebrew and English, with a synced player. A complete product behind it: SMS login, prepaid points, card payments and automatic invoices.</p>
 <p><strong>Live · open to everyone</strong><br>
 <a href="https://tamlil.x-technologies.co.il/auth/register">Sign up</a> · <a href="https://x-technologies.co.il/blog/tamlil-hebrew-transcription-saas">The story</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://transit-portal.x-technologies.co.il"><img src="assets/bus-by-sms.jpg" alt="The Bus by SMS home page, with a sample text message and the reply listing arrival times" width="100%"></a>
 <h3>Bus by SMS · אוטובוס בסמס</h3>
-<p>Text a bus-stop number, or call, and get real-time arrival times. No smartphone and no internet needed, so it works on a kosher phone. Behind it is a portal with sign-up, points, payments and invoices.</p>
+<p>Text a bus-stop number, or call, and get real-time arrival times. No smartphone and no internet needed, so it works on a kosher phone. Behind it: a portal with sign-up, points, payments and invoices.</p>
 <p><strong>Live · open to everyone</strong><br>
 <a href="https://transit-portal.x-technologies.co.il">Service site</a> · <a href="https://x-technologies.co.il/blog/transit-portal-bus-by-sms">The story</a></p>
 </td>
@@ -35,14 +35,14 @@ Things I built and run myself. "The story" links go to the full write-up on my s
 <td width="50%" valign="top">
 <a href="https://apps.apple.com/app/id6840617362"><img src="assets/lecture-timer.jpg" alt="The Lecture Timer talk screen on a tablet: a giant clock, the current topic and a tag showing the talk is behind plan" width="100%"></a>
 <h3>Lecture Timer · שעון מרצה</h3>
-<p>A giant clock and a talk plan on one screen. The speaker sees the current topic, the time left for it, and whether the talk is ahead of plan or behind. The plan can be built straight from a PowerPoint file. No ads, no account, no internet.</p>
-<p><strong>On the App Store for iPhone and iPad · Android in testing</strong><br>
+<p>A giant clock and a talk plan on one screen: the current topic, the time left for it, and whether you are ahead of plan or behind. The plan can be built straight from a PowerPoint file. No ads, no account, no internet.</p>
+<p><strong>On the App Store · Android in testing</strong><br>
 <a href="https://apps.apple.com/app/id6840617362">App Store</a> · <a href="https://x-technologies.co.il/systems/lecture-timer">Details</a> · <a href="https://x-technologies.co.il/blog/google-play-12-testers-closed-testing">Join the Android testers</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://tifzoret.x-technologies.co.il/"><img src="assets/tifzoret.jpg" alt="The Tifzoret word-search generator: settings on one side, a print-ready worksheet on the other" width="100%"></a>
 <h3>Tifzoret · מחולל תפזורות</h3>
-<p>A free Hebrew word-search worksheet generator. Paste a word list and get a print-ready worksheet with a solution page. The whole tool is one HTML file: no server, no sign-up, no ads. Built in one afternoon from a single Claude Code prompt.</p>
+<p>A free Hebrew word-search worksheet generator: paste a word list, get a print-ready worksheet with a solution page. One HTML file, no server, no sign-up. Built in one afternoon from a single Claude Code prompt.</p>
 <p><strong>Live · free · open source (MIT)</strong><br>
 <a href="https://tifzoret.x-technologies.co.il/">Open the tool</a> · <a href="https://github.com/sagi770/tifzoret">Code</a> · <a href="https://x-technologies.co.il/blog/tifzoret-from-prompt-to-product">The story</a></p>
 </td>
@@ -58,14 +58,14 @@ Tools you run yourself. Both come with instructions written for Claude Code, so 
 <td width="50%" valign="top">
 <a href="https://github.com/sagi770/tamlil-bot"><img src="assets/tamlil-bot.png" alt="tamlil-bot: a Telegram transcription bot, Hebrew, by speaker, open source under the MIT license" width="100%"></a>
 <h3>tamlil-bot · בוט תמלול לטלגרם</h3>
-<p>A Telegram bot that transcribes voice messages, audio and video by speaker, Hebrew first, with optional summaries. You run your own copy on Vercel's free Hobby plan and pay only for the audio you transcribe. Claude Code installs it after one sentence: build me the app.</p>
+<p>A Telegram bot that transcribes voice messages, audio and video by speaker, Hebrew first, with optional summaries. You run your own copy on Vercel's free Hobby plan, and Claude Code installs it after one sentence: "build me the app".</p>
 <p><strong>Open source · MIT</strong><br>
 <a href="https://github.com/sagi770/tamlil-bot">Code</a> · <a href="https://x-technologies.co.il/blog/tamlil-bot-open-source-telegram-transcription">The story</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/sagi770/form-to-phone"><img src="assets/form-to-phone.png" alt="form-to-phone: a form step on a phone next to the original paper form, filled in" width="100%"></a>
 <h3>form-to-phone · טופס לטלפון</h3>
-<p>Turns a paper form (Word or PDF) into a small web app that people fill in on a phone, step by step, and that hands back the original document with the answers written on it. No server and no database: nothing typed leaves the phone. An engine plus a Claude Code skill for the next form.</p>
+<p>Turns a paper form (Word or PDF) into a small web app that people fill in on a phone, and that hands back the original document with the answers written on it. No server and no database: nothing typed leaves the phone.</p>
 <p><strong>Open source · MIT</strong><br>
 <a href="https://github.com/sagi770/form-to-phone">Code</a> · <a href="https://x-technologies.co.il/blog/second-form-pdf-to-phone-app">The story</a></p>
 </td>
